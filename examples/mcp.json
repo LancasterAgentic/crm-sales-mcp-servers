@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "universalmcp": {
+      "url": "https://api.universalmcp.app/mcp"
+    },
+    "hubspot": {
+      "url": "https://api.universalmcp.app/mcp/hubspot"
+    },
+    "salesforce": {
+      "url": "https://api.universalmcp.app/mcp/salesforce"
+    },
+    "pipedrive": {
+      "url": "https://api.universalmcp.app/mcp/pipedrive"
+    }
+  }
+}
