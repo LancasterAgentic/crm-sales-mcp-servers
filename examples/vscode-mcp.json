@@ -1,0 +1,20 @@
+{
+  "servers": {
+    "universalmcp": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp"
+    },
+    "hubspot": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/hubspot"
+    },
+    "salesforce": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/salesforce"
+    },
+    "pipedrive": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/pipedrive"
+    }
+  }
+}
