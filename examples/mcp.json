@@ -6,11 +6,11 @@
     "hubspot": {
       "url": "https://api.universalmcp.app/mcp/hubspot"
     },
+    "mailchimp": {
+      "url": "https://api.universalmcp.app/mcp/mailchimp"
+    },
     "salesforce": {
       "url": "https://api.universalmcp.app/mcp/salesforce"
-    },
-    "pipedrive": {
-      "url": "https://api.universalmcp.app/mcp/pipedrive"
     }
   }
 }

@@ -8,13 +8,13 @@
       "type": "http",
       "url": "https://api.universalmcp.app/mcp/hubspot"
     },
+    "mailchimp": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/mailchimp"
+    },
     "salesforce": {
       "type": "http",
       "url": "https://api.universalmcp.app/mcp/salesforce"
-    },
-    "pipedrive": {
-      "type": "http",
-      "url": "https://api.universalmcp.app/mcp/pipedrive"
     }
   }
 }
