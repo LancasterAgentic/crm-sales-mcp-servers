@@ -1,19 +1,19 @@
-# CRM & Sales MCP Servers for ChatGPT, Claude & Gemini (4,782 Software Tools)
+# CRM & Sales MCP Servers for ChatGPT, Claude & Gemini (6,422 Software Tools)
 
 [![Universal MCP connector](https://glama.ai/mcp/connectors/app.universalmcp/hub/badges/score.svg)](https://glama.ai/mcp/connectors/app.universalmcp/hub)
 [![Official MCP Registry](https://img.shields.io/badge/Official%20MCP%20Registry-app.universalmcp%2Fhub-2563eb)](https://registry.modelcontextprotocol.io/v0.1/servers/app.universalmcp%2Fhub/versions/latest)
 [![Pricing: 100% Free](https://img.shields.io/badge/Pricing-100%25%20Free-16a34a)](https://universalmcp.app)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/LancasterAgentic/crm-sales-mcp-servers/blob/main/LICENSE)
 
-Connect **ChatGPT, Claude, Gemini, Claude Code, Cursor, VS Code, Windsurf, and AI agents** directly to **4,782 CRM, sales pipeline, revenue intelligence, CPQ, and lead management software** over stateless remote Streamable HTTP MCP.
+Connect **ChatGPT, Claude, Gemini, Claude Code, Cursor, VS Code, Windsurf, and AI agents** directly to **6,422 CRM, sales pipeline, revenue intelligence, CPQ, and lead management software** over stateless remote Streamable HTTP MCP.
 
-Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **120,607** deduped software tools), **100% Free** for individuals and teams with view-only defaults, per-user/per-area permissions, and zero stored business records (API keys and OAuth tokens are envelope-encrypted in our vault).
+Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **167,877** clean deduped software tools), **100% Free** for individuals and teams with view-only defaults, per-user/per-area permissions, and zero stored business records (API keys and OAuth tokens are envelope-encrypted in our vault).
 
-- **Website & Full Catalog (120,607 Tools):** [https://universalmcp.app](https://universalmcp.app)
+- **Website & Full Catalog (167,877 Tools):** [https://universalmcp.app](https://universalmcp.app)
 - **Flagship GitHub Hub:** [LancasterAgentic/universalmcp](https://github.com/LancasterAgentic/universalmcp)
 - **Flagship Multi-Software Hub Endpoint:** `https://api.universalmcp.app/mcp`
 - **Dedicated Per-Software Endpoints:** `https://api.universalmcp.app/mcp/<slug>`
-- **Machine-Readable Catalog:** [`catalog.json`](./catalog.json)
+- **Machine-Readable Catalog:** [`catalog.json`](https://github.com/LancasterAgentic/crm-sales-mcp-servers/blob/main/catalog.json)
 - **Operator:** **Lancaster Agentic LLC** (`2021 Synergy Ln, Sarasota, FL 34240, USA`; `support@lancasteragentic.com`)
 
 ---
@@ -40,31 +40,38 @@ Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **120,60
 
 ---
 
-## Browse All 4,782 CRM & Sales MCP Servers (19 Shards)
+## Browse All 6,422 CRM & Sales MCP Servers (26 Shards)
 
-Every single software tool in this vertical is organized into fast-loading `40-80 KB` Markdown shards under `stacks/` (starting at [`stacks/part-001.md`](./stacks/part-001.md)) so GitHub and search crawlers index 100% of endpoints without truncation:
+Every single software tool in this vertical is organized into fast-loading `40-80 KB` Markdown shards under `stacks/` (starting at [`stacks/part-001.md`](https://github.com/LancasterAgentic/crm-sales-mcp-servers/blob/main/stacks/part-001.md)) so GitHub and search crawlers index 100% of endpoints via crawlable `/blob/main/` links without truncation:
 
 | Shard | Tools | Alphabetical Range | File Size | Endpoint Table |
 |---|---:|---|---:|---|
-| **Part 001** | 255 | `100 Dials` to `API4COM Voice` | 59.9 KB | [Browse 255 Tools](./stacks/part-001.md) |
-| **Part 002** | 256 | `Apimo` to `blau direkt` | 60.1 KB | [Browse 256 Tools](./stacks/part-002.md) |
-| **Part 003** | 256 | `BLB System CRM` to `Chatweb CRM` | 60.1 KB | [Browse 256 Tools](./stacks/part-003.md) |
-| **Part 004** | 256 | `ChatWithCRM Agentic CRM` to `Coterie` | 60.0 KB | [Browse 256 Tools](./stacks/part-004.md) |
-| **Part 005** | 256 | `countdownmail.com` to `Distribook` | 60.1 KB | [Browse 256 Tools](./stacks/part-005.md) |
-| **Part 006** | 257 | `DL25` to `Field Force Connect` | 60.1 KB | [Browse 257 Tools](./stacks/part-006.md) |
-| **Part 007** | 258 | `Fieldline Pro` to `Grit Board` | 60.1 KB | [Browse 258 Tools](./stacks/part-007.md) |
-| **Part 008** | 253 | `GRO.co` to `Intellimedia LP` | 60.1 KB | [Browse 253 Tools](./stacks/part-008.md) |
-| **Part 009** | 259 | `IntelliOne Hub` to `Leadport` | 60.1 KB | [Browse 259 Tools](./stacks/part-009.md) |
-| **Part 010** | 256 | `LeadPro` to `meetergo` | 60.1 KB | [Browse 256 Tools](./stacks/part-010.md) |
-| **Part 011** | 257 | `Meetime` to `NoClutterCRM` | 60.0 KB | [Browse 257 Tools](./stacks/part-011.md) |
-| **Part 012** | 256 | `Nocore` to `Pavoot` | 60.1 KB | [Browse 256 Tools](./stacks/part-012.md) |
-| **Part 013** | 256 | `Pawfectly Booked` to `Query Vendas` | 60.1 KB | [Browse 256 Tools](./stacks/part-013.md) |
-| **Part 014** | 253 | `Qui-Quo` to `Sales CRM & Sales Training` | 60.0 KB | [Browse 253 Tools](./stacks/part-014.md) |
-| **Part 015** | 255 | `Sales Funda` to `SmartContact CRM` | 60.1 KB | [Browse 255 Tools](./stacks/part-015.md) |
-| **Part 016** | 255 | `SmartCRM` to `Tagme` | 59.9 KB | [Browse 255 Tools](./stacks/part-016.md) |
-| **Part 017** | 256 | `Tagtoo` to `ULTARUS` | 60.0 KB | [Browse 256 Tools](./stacks/part-017.md) |
-| **Part 018** | 261 | `Ultimate CRM` to `WeNext` | 60.1 KB | [Browse 261 Tools](./stacks/part-018.md) |
-| **Part 019** | 171 | `Wepass` to `Ágil Net` | 40.1 KB | [Browse 171 Tools](./stacks/part-019.md) |
+| **Part 001** | 251 | `1 Oak Mls` to `AiST Ai` | 59.8 KB | [Browse 251 Tools](https://github.com/LancasterAgentic/crm-sales-mcp-servers/blob/main/stacks/part-001.md) |
+| **Part 002** | 257 | `AITable.ai` to `Aucon` | 60.1 KB | [Browse 257 Tools](https://github.com/LancasterAgentic/crm-sales-mcp-servers/blob/main/stacks/part-002.md) |
+| **Part 003** | 253 | `Audara` to `BoBank` | 60.1 KB | [Browse 253 Tools](https://github.com/LancasterAgentic/crm-sales-mcp-servers/blob/main/stacks/part-003.md) |
+| **Part 004** | 253 | `Bobcares` to `Centris AI` | 60.0 KB | [Browse 253 Tools](https://github.com/LancasterAgentic/crm-sales-mcp-servers/blob/main/stacks/part-004.md) |
+| **Part 005** | 252 | `CentrixOne` to `Cogny` | 60.1 KB | [Browse 252 Tools](https://github.com/LancasterAgentic/crm-sales-mcp-servers/blob/main/stacks/part-005.md) |
+| **Part 006** | 252 | `Cogo Site` to `CRMJIO` | 60.0 KB | [Browse 252 Tools](https://github.com/LancasterAgentic/crm-sales-mcp-servers/blob/main/stacks/part-006.md) |
+| **Part 007** | 251 | `CRMlead` to `Digivox` | 60.1 KB | [Browse 251 Tools](https://github.com/LancasterAgentic/crm-sales-mcp-servers/blob/main/stacks/part-007.md) |
+| **Part 008** | 253 | `Dimo Crm` to `EventQuo` | 60.1 KB | [Browse 253 Tools](https://github.com/LancasterAgentic/crm-sales-mcp-servers/blob/main/stacks/part-008.md) |
+| **Part 009** | 256 | `Eventro` to `FreedomLogic` | 60.1 KB | [Browse 256 Tools](https://github.com/LancasterAgentic/crm-sales-mcp-servers/blob/main/stacks/part-009.md) |
+| **Part 010** | 252 | `FreedomSoft` to `GVP` | 60.0 KB | [Browse 252 Tools](https://github.com/LancasterAgentic/crm-sales-mcp-servers/blob/main/stacks/part-010.md) |
+| **Part 011** | 252 | `Gym One` to `InmoProCRM` | 60.1 KB | [Browse 252 Tools](https://github.com/LancasterAgentic/crm-sales-mcp-servers/blob/main/stacks/part-011.md) |
+| **Part 012** | 253 | `Inner Reality` to `knocknock` | 60.0 KB | [Browse 253 Tools](https://github.com/LancasterAgentic/crm-sales-mcp-servers/blob/main/stacks/part-012.md) |
+| **Part 013** | 256 | `Knockwell` to `Lisan Workspace` | 60.0 KB | [Browse 256 Tools](https://github.com/LancasterAgentic/crm-sales-mcp-servers/blob/main/stacks/part-013.md) |
+| **Part 014** | 252 | `ListBrew` to `Metadrob` | 60.0 KB | [Browse 252 Tools](https://github.com/LancasterAgentic/crm-sales-mcp-servers/blob/main/stacks/part-014.md) |
+| **Part 015** | 256 | `Metaforma` to `nexti:CRM` | 60.0 KB | [Browse 256 Tools](https://github.com/LancasterAgentic/crm-sales-mcp-servers/blob/main/stacks/part-015.md) |
+| **Part 016** | 251 | `Nexties` to `Ordo Ai` | 60.0 KB | [Browse 251 Tools](https://github.com/LancasterAgentic/crm-sales-mcp-servers/blob/main/stacks/part-016.md) |
+| **Part 017** | 257 | `Orelan` to `PowerDialerX` | 60.1 KB | [Browse 257 Tools](https://github.com/LancasterAgentic/crm-sales-mcp-servers/blob/main/stacks/part-017.md) |
+| **Part 018** | 251 | `PR IQ` to `Realmaker` | 60.1 KB | [Browse 251 Tools](https://github.com/LancasterAgentic/crm-sales-mcp-servers/blob/main/stacks/part-018.md) |
+| **Part 019** | 252 | `RealmsGate` to `SalesAndMarketing.ai` | 60.2 KB | [Browse 252 Tools](https://github.com/LancasterAgentic/crm-sales-mcp-servers/blob/main/stacks/part-019.md) |
+| **Part 020** | 248 | `SalesBabu CRM` to `Signilio` | 60.1 KB | [Browse 248 Tools](https://github.com/LancasterAgentic/crm-sales-mcp-servers/blob/main/stacks/part-020.md) |
+| **Part 021** | 250 | `SIGNL` to `Stampede` | 60.1 KB | [Browse 250 Tools](https://github.com/LancasterAgentic/crm-sales-mcp-servers/blob/main/stacks/part-021.md) |
+| **Part 022** | 254 | `Stamply` to `TeamSync` | 60.0 KB | [Browse 254 Tools](https://github.com/LancasterAgentic/crm-sales-mcp-servers/blob/main/stacks/part-022.md) |
+| **Part 023** | 251 | `TeamSystem` to `Twizzlo` | 60.0 KB | [Browse 251 Tools](https://github.com/LancasterAgentic/crm-sales-mcp-servers/blob/main/stacks/part-023.md) |
+| **Part 024** | 259 | `TwnSqr` to `vTiger Developers` | 60.1 KB | [Browse 259 Tools](https://github.com/LancasterAgentic/crm-sales-mcp-servers/blob/main/stacks/part-024.md) |
+| **Part 025** | 256 | `VUBIS` to `YoLead` | 60.0 KB | [Browse 256 Tools](https://github.com/LancasterAgentic/crm-sales-mcp-servers/blob/main/stacks/part-025.md) |
+| **Part 026** | 94 | `Yoloveo Software` to `Ágil Net` | 23.0 KB | [Browse 94 Tools](https://github.com/LancasterAgentic/crm-sales-mcp-servers/blob/main/stacks/part-026.md) |
 
 ---
 
