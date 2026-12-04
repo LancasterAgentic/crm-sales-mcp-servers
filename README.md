@@ -18,6 +18,26 @@ Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **167,87
 
 ---
 
+<!-- START:BUSINESS_SUBCATEGORIES -->
+## Browse CRM & Sales by Business Sub-Category (10 Niche Guides)
+
+Jump straight to curated sub-industry MCP guides with real-world buyer prompts, read-only safety guidance, copy-paste configs, and matching software tables — also mirrored as static HTML docs at [lancasteragentic.github.io/crm-sales/](https://lancasteragentic.github.io/crm-sales/) and live at [https://universalmcp.app/category/crm-and-sales](https://universalmcp.app/category/crm-and-sales):
+
+| Business Sub-Category Guide | Matching Tools | HTML Docs Mirror |
+|---|---:|---|
+| **[B2B Sales CRM & Pipeline Management](https://github.com/LancasterAgentic/crm-sales-mcp-servers/blob/main/industries/b2b-sales-crm-mcp-servers.md)** | 4,223 | [Docs Page](https://lancasteragentic.github.io/crm-sales/b2b-sales-crm/) |
+| **[Sales Engagement, Cold Outreach & Dialers](https://github.com/LancasterAgentic/crm-sales-mcp-servers/blob/main/industries/sales-engagement-outreach-mcp-servers.md)** | 207 | [Docs Page](https://lancasteragentic.github.io/crm-sales/sales-engagement-outreach/) |
+| **[CPQ, Sales Proposals & Interactive Quotes](https://github.com/LancasterAgentic/crm-sales-mcp-servers/blob/main/industries/cpq-proposals-quoting-mcp-servers.md)** | 281 | [Docs Page](https://lancasteragentic.github.io/crm-sales/cpq-proposals-quoting/) |
+| **[Revenue Intelligence, Call Recording & Forecasting](https://github.com/LancasterAgentic/crm-sales-mcp-servers/blob/main/industries/revenue-intelligence-forecasting-mcp-servers.md)** | 344 | [Docs Page](https://lancasteragentic.github.io/crm-sales/revenue-intelligence-forecasting/) |
+| **[B2B Lead Enrichment, Data & Prospecting](https://github.com/LancasterAgentic/crm-sales-mcp-servers/blob/main/industries/lead-enrichment-prospecting-mcp-servers.md)** | 202 | [Docs Page](https://lancasteragentic.github.io/crm-sales/lead-enrichment-prospecting/) |
+| **[Partner Portals, Resellers & Channel PRM](https://github.com/LancasterAgentic/crm-sales-mcp-servers/blob/main/industries/partner-channel-prm-mcp-servers.md)** | 329 | [Docs Page](https://lancasteragentic.github.io/crm-sales/partner-channel-prm/) |
+| **[Sales Commissions & Incentive Compensation](https://github.com/LancasterAgentic/crm-sales-mcp-servers/blob/main/industries/commission-incentive-comp-mcp-servers.md)** | 210 | [Docs Page](https://lancasteragentic.github.io/crm-sales/commission-incentive-comp/) |
+| **[Digital Sales Rooms & Buyer Enablement](https://github.com/LancasterAgentic/crm-sales-mcp-servers/blob/main/industries/pipeline-deal-rooms-mcp-servers.md)** | 336 | [Docs Page](https://lancasteragentic.github.io/crm-sales/pipeline-deal-rooms/) |
+| **[Agency, Insurance & Local Services CRM](https://github.com/LancasterAgentic/crm-sales-mcp-servers/blob/main/industries/real-estate-insurance-crm-mcp-servers.md)** | 136 | [Docs Page](https://lancasteragentic.github.io/crm-sales/real-estate-insurance-crm/) |
+| **[Inbound Lead Routing & Demo Booking](https://github.com/LancasterAgentic/crm-sales-mcp-servers/blob/main/industries/lead-capture-scheduling-crm-mcp-servers.md)** | 177 | [Docs Page](https://lancasteragentic.github.io/crm-sales/lead-capture-scheduling-crm/) |
+
+<!-- END:BUSINESS_SUBCATEGORIES -->
+
 ## Featured CRM & Sales Software Integrations
 
 | Software | Category | Description | Connect |
